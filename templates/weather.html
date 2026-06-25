@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The weather forecast</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+
+        <h1>Weather forecast</h1>
+
+        <form method="POST">
+            <p> Please enter the name of the city:</p>
+            <input name="city" placeholder="e.g. London" required>
+            <button type="submit">Get weather</button>
+        </form>
+
+        {% if error %}
+            <p class="error">{{ error }}</p>
+        {% endif %}
+
+        {% if weather_i %}
+            <div class="weather">
+
+                <h2>{{ weather_i.city }}</h2>
+
+                <img src="{{ weather_i.picture }}" width="100" alt="weather icon">
+
+                <p><b>Temperature:</b> {{ weather_i.temp }} °C</p>
+
+                <p><b>Conditions:</b> {{ weather_i.conditions }}</p>
+
+                <p><b>Date:</b> {{ weather_i.date }}</p>
+
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>

@@ -1,0 +1,76 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #fff;
+}
+
+/* Основний контейнер */
+.container {
+    background: rgba(0, 0, 0, 0.25);
+    padding: 30px;
+    border-radius: 20px;
+    width: 320px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Заголовок */
+h1 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* Поле вводу */
+input {
+    width: 80%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    margin-bottom: 10px;
+}
+
+/* Кнопка */
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #00cec9;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00b894;
+}
+
+/* Блок погоди */
+.weather {
+    margin-top: 20px;
+}
+
+/* Температура */
+.temp {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+/* Опис погоди */
+.conditions {
+    font-size: 18px;
+    margin-top: 5px;
+    opacity: 0.9;
+}
+
+/* Іконка */
+img {
+    margin-top: 10px;
+    width: 100px;
+}
